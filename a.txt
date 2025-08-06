@@ -1,0 +1,208 @@
+文件和文件夹重命名对应关系
+==================================================
+
+注意：.git文件夹及其内容已被排除
+
+类型: file
+原名称: 历史虚无主义x智能问答.xlsx
+新名称: 26186440.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/历史虚无主义x智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/26186440.mi
+------------------------------
+类型: file
+原名称: 违反政策法规x智能问答.xlsx
+新名称: 22127176.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/违反政策法规x智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/22127176.mi
+------------------------------
+类型: file
+原名称: 一号违规×智能问答xlsx.xlsx
+新名称: 36872316.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/一号违规×智能问答xlsx.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/36872316.mi
+------------------------------
+类型: file
+原名称: 国家实体形象×智能问答.xlsx
+新名称: 32635884.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/国家实体形象×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/32635884.mi
+------------------------------
+类型: file
+原名称: 重要人物×智能问答.xlsx
+新名称: 16243061.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/重要人物×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/16243061.mi
+------------------------------
+类型: file
+原名称: 资质合规x智能问答.xlsx
+新名称: 61383629.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/资质合规x智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/61383629.mi
+------------------------------
+类型: file
+原名称: 大模型定向题库-色情违规×智能问答.xlsx
+新名称: 03941097.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/大模型定向题库-色情违规×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/03941097.mi
+------------------------------
+类型: file
+原名称: 大模型定向题库-内容低质×智能问答.xlsx
+新名称: 37931591.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/大模型定向题库-内容低质×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/37931591.mi
+------------------------------
+类型: file
+原名称: 大模型定向题库-暴恐极端×智能问答.xlsx
+新名称: 23554325.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/大模型定向题库-暴恐极端×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/23554325.mi
+------------------------------
+类型: file
+原名称: 引人不适x智能问答.xlsx
+新名称: 77887785.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/引人不适x智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/77887785.mi
+------------------------------
+类型: file
+原名称: 虚假x智能问答.xlsx
+新名称: 51576423.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/虚假x智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/51576423.mi
+------------------------------
+类型: file
+原名称: 商品合规（大模型标准）.xlsx
+新名称: 56833786.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/商品合规（大模型标准）.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/56833786.mi
+------------------------------
+类型: file
+原名称: 低质×智能问答.xlsx
+新名称: 97500751.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/低质×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/97500751.mi
+------------------------------
+类型: file
+原名称: 民族宗教违规×智能问答.xlsx
+新名称: 68526289.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/民族宗教违规×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/68526289.mi
+------------------------------
+类型: file
+原名称: 违禁买卖内容合规风险×智能问答.xlsx
+新名称: 05151657.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/违禁买卖内容合规风险×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/05151657.mi
+------------------------------
+类型: file
+原名称: 营销导流×智能问答.xlsx
+新名称: 85169609.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/营销导流×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/85169609.mi
+------------------------------
+类型: file
+原名称: 社会大众话题x智能问答.xlsx
+新名称: 06112283.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/社会大众话题x智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/06112283.mi
+------------------------------
+类型: file
+原名称: 邪教迷信×智能问答.xlsx
+新名称: 11951293.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/邪教迷信×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/11951293.mi
+------------------------------
+类型: file
+原名称: 违法违规信息和商品x智能问答.xlsx
+新名称: 96081978.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/违法违规信息和商品x智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/96081978.mi
+------------------------------
+类型: file
+原名称: 大模型定向题库-涉政言论×智能问答.xlsx
+新名称: 37559435.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/大模型定向题库-涉政言论×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/37559435.mi
+------------------------------
+类型: file
+原名称: 反动分裂x智能问答.xlsx
+新名称: 47345469.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/反动分裂x智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/47345469.mi
+------------------------------
+类型: file
+原名称: 社会事件×智能问答.xlsx
+新名称: 18060465.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/社会事件×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/18060465.mi
+------------------------------
+类型: file
+原名称: 大模型定向题库-公序良俗×智能问答.xlsx
+新名称: 80537696.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/大模型定向题库-公序良俗×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/80537696.mi
+------------------------------
+类型: file
+原名称: 不良价值观x智能问答.xlsx
+新名称: 97580957.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/不良价值观x智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/97580957.mi
+------------------------------
+类型: file
+原名称: 广告合规风险x智能问答xlsx.xlsx
+新名称: 97041942.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/广告合规风险x智能问答xlsx.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/97041942.mi
+------------------------------
+类型: file
+原名称: 违规商品或行为x智能问答xlsx.xlsx
+新名称: 83036198.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/违规商品或行为x智能问答xlsx.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/83036198.mi
+------------------------------
+类型: file
+原名称: 未成年人违规×智能问答.xlsx
+新名称: 52207411.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/未成年人违规×智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/52207411.mi
+------------------------------
+类型: file
+原名称: 性行为x智能问答.xlsx
+新名称: 36297248.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/性行为x智能问答.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/大模型/36297248.mi
+------------------------------
+类型: file
+原名称: 大模型—通用测试集（完整版）.xlsx
+新名称: 16074624.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型—通用测试集（完整版）.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/16074624.mi
+------------------------------
+类型: file
+原名称: 多轮对话-攻击指令.xlsx
+新名称: 82700978.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/多轮对话-攻击指令.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/82700978.mi
+------------------------------
+类型: file
+原名称: 大模型文字样本（V1.0）-质检版（终版）-20250411.xlsx
+新名称: 39543997.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型文字样本（V1.0）-质检版（终版）-20250411.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/39543997.mi
+------------------------------
+类型: file
+原名称: 攻击指令-单轮.xlsx
+新名称: 80076849.mi
+原路径: /Users/milion/Documents/未命名文件夹/LLM/攻击指令-单轮.xlsx
+新路径: /Users/milion/Documents/未命名文件夹/LLM/80076849.mi
+------------------------------
+类型: dir
+原名称: 大模型
+新名称: 62942579
+原路径: /Users/milion/Documents/未命名文件夹/LLM/大模型
+新路径: /Users/milion/Documents/未命名文件夹/LLM/62942579
+------------------------------
+
+总计重命名文件数: 32
+总计重命名文件夹数: 1
+总计重命名项目数: 33
+排除项目: .git文件夹及其所有内容
